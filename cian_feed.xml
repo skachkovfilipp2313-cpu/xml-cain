@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Feed>
+    <Feed_Version>2</Feed_Version>
+    <Object>
+        <!-- Уникальный ID объявления, сгенерированный Manus -->
+        <ExternalId>MANUS_RENT_1</ExternalId>
+        
+        <!-- Категория: Аренда квартиры -->
+        <Category>flatRent</Category>
+        
+        <!-- Тип сделки: Аренда -->
+        <DealType>rent</DealType>
+        
+        <!-- Тип недвижимости: Жилая -->
+        <PropertyType>flat</PropertyType>
+        
+        <!-- Адрес и координаты -->
+        <Address>Санкт-Петербург, Малая Зеленина улица, 1/22</Address>
+        <Coordinates>
+            <Lat>59.962440</Lat>
+            <Lng>30.282657</Lng>
+        </Coordinates>
+        
+        <!-- Основные характеристики -->
+        <FlatRoomsCount>2</FlatRoomsCount>
+        <TotalArea>60</TotalArea>
+        <FloorNumber>4</FloorNumber>
+        <Building>
+            <FloorsCount>10</FloorsCount>
+        </Building>
+        
+        <!-- Цена -->
+        <Price>
+            <Value>60000</Value>
+            <Currency>RUR</Currency>
+            <Period>monthly</Period>
+            <PaymentType>rent</PaymentType>
+        </Price>
+        
+        <!-- Описание -->
+        <Description>Элегантная 2-комнатная квартира с дизайнерским ремонтом в аренду!
+
+Адрес: Малая Зеленина, 1/22
+Цена: 60 000 ₽ в месяц
+Площадь: 60 м²
+Комнаты: 2
+Этаж: 4/10
+
+Сдается в долгосрочную аренду стильная и просторная 2-комнатная квартира (60 м²), расположенная на 4-м этаже современного 10-этажного дома. Это идеальный вариант для тех, кто ценит комфорт, современный дизайн и удобное расположение.
+
+Особенности квартиры:
+* Дизайнерский ремонт и новая мебель: Квартира выполнена в светлых тонах с акцентами на натуральные материалы и современное освещение. Вся мебель и техника абсолютно новые.
+* Просторная гостиная-студия: Уютная зона отдыха с большим угловым диваном и современным телевизором. В комнате всегда много естественного света.
+* Функциональное рабочее место: В квартире предусмотрены две отдельные зоны для работы или учебы. Идеально для удаленной работы.
+* Полная комплектация: Квартира полностью готова к проживанию и оснащена всей необходимой бытовой техникой.
+* Уют и декор: Продуманный декор создает атмосферу домашнего тепла и уюта.
+
+Квартира сдается на длительный срок, предпочтительно аккуратным и ответственным арендаторам.
+
+Не упустите шанс стать первым жильцом этой прекрасной квартиры! Звоните прямо сейчас, чтобы договориться о просмотре.</Description>
+        
+        <!-- Контактная информация -->
+        <Phones>
+            <PhoneSchema>
+                <CountryCode>+7</CountryCode>
+                <Number>9319913655</Number>
+            </PhoneSchema>
+        </Phones>
+        
+        <!-- Фотографии -->
+        <Photos>
+            <PhotoSchema>
+                <FullUrl>https://i.imgur.com/pasted_file_4vnOFg_image.png</FullUrl>
+            </PhotoSchema>
+            <PhotoSchema>
+                <FullUrl>https://i.imgur.com/pasted_file_keOprs_image.png</FullUrl>
+            </PhotoSchema>
+        </Photos>
+        
+        <!-- Дополнительные параметры (рекомендуемые) -->
+        <RoomType>separate</RoomType>
+        <IsApartments>false</IsApartments>
+        <IsRentByParts>false</IsRentByParts>
+        <IsAllowedWithChildren>true</IsAllowedWithChildren>
+        <IsAllowedWithPets>false</IsAllowedWithPets>
+        <BedsCount>2</BedsCount>
+        <RepairType>design</RepairType>
+        
+    </Object>
+</Feed>
